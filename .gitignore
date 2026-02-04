@@ -1,1 +1,31 @@
-__pychache__
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Django / Flask
+db.sqlite3
+*.log
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / cache
+build/
+dist/
+*.egg-info/
+
+# Archives & binaries
+*.zip
+*.exe
